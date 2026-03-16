@@ -1,0 +1,23 @@
+
+import './App.css'
+import Card from './components/Card'
+
+function App() {
+  const [count,setCount] = useState(0);
+
+  function handleClick() {
+    setCount(count+1);
+  }
+  return (
+    
+      <div>
+        <Button handleClick={handleClick}
+        text="click me">
+          <h1>{count}</h1>
+        </Button>
+      </div>
+    
+  )
+}
+//content between div tag is children
+export default App
